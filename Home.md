@@ -28,9 +28,8 @@ URL：`https://xxxxxx.xxxxxx.workers.dev/?https://api.github.com/repos/_user_/_r
 
 请求体（body）：
 
-
+```
 {
-
      "token": "your github repo token",
 
      "ref": "master",
@@ -38,6 +37,6 @@ URL：`https://xxxxxx.xxxxxx.workers.dev/?https://api.github.com/repos/_user_/_r
      "inputs": {
 
          "message": "<<<{{EntryTitle}}>>>"
-
      }
  }
+```
