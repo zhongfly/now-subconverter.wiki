@@ -10,6 +10,8 @@ Welcome to the now-subconverter wiki!
 # cloudflare worker
 部署后，将ifttt发送的请求转发至`url`地址，并且添加`'Authorization'`请求头，去除ifttt发送的message中首尾的空格与回车。
 
+使用的js脚本见[wiki](https://github.com/zhongfly/now-subconverter/wiki/cloudflare-worker%E8%84%9A%E6%9C%AC)
+
 
 # ifttt设置：
 if this then that
