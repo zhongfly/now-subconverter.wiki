@@ -8,7 +8,7 @@ Welcome to the now-subconverter wiki!
 其中设置通过workflow_dispatch触发action，输入变量`message`作为commit信息
 
 # cloudflare worker
-部署后，将ifttt发送的请求转发至`url`地址，并且添加`'Authorization'`请求头，去除ifttt发送的message中首尾的空格与回车：
+部署后，将ifttt发送的请求转发至`url`地址，并且添加`'Authorization'`请求头，去除ifttt发送的message中首尾的空格与回车。
 
 
 # ifttt设置：
