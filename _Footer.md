@@ -1,2 +1,0 @@
-# ifttt触发
-IFTTT 可以定时检查RSS是否更新，如果有更新，则使用webhook来触发更新，但不能在请求头中增加认证信息，使得无法通过github的鉴权，于是借用cf worker对发出的请求再次处理后转发给github
