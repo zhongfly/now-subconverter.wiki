@@ -3,7 +3,7 @@ if this then that
 
 this：通过RSS订阅出现new item触发，[RSS订阅链接](https://github.com/tindy2013/subconverter/commits/master.atom)
 
-that：执行动作Wwebhook中的make a web request
+that：执行动作Webhook中的make a web request
 
 method：POST
 
