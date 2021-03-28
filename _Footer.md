@@ -1,4 +1,2 @@
-# github action
-见[workflow文件](https://github.com/zhongfly/now-subconverter/blob/master/.github/workflows/main.yml)
-
-其中设置通过workflow_dispatch触发action，输入变量`message`作为commit信息
+# ifttt触发
+IFTTT 可以定时检查RSS是否更新，如果有更新，则使用webhook来触发更新，但不能在请求头中增加认证信息，使得无法通过github的鉴权，于是借用cf worker对发出的请求再次处理后转发给github
